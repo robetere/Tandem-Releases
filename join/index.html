@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Private Tandem invitation</title>
+<style>body{background:#edf6f2;color:#123533;font:17px/1.5 system-ui;margin:10vh auto;padding:20px;max-width:420px}main{background:white;border-radius:26px;padding:26px}b{color:#076055}h1{font-size:26px}a{display:block;text-align:center;padding:15px;background:#076055;color:white;border-radius:16px;text-decoration:none;font-weight:bold}a[hidden]{display:none}small{color:#526e6b}</style>
+<main><b>Tandem · Etere Labs</b><h1>Private invitation</h1><p id="note">Open the complete invitation from your private chat.</p><a id="openApp" hidden>Open Tandem</a><p><small>Only accept links from someone you trust. Keep this link private. If the button doesn’t work, copy the original link from your chat and paste it into Tandem under Sharing.</small></p></main>
+<script>
+const token=location.hash.slice(1);
+history.replaceState(null,'',location.pathname);
+if(/^(coach|home)\/T1\.[A-Za-z0-9_-]{10,200}\.[A-Za-z0-9_-]{43}$/.test(token)){
+ document.getElementById('note').textContent=token.startsWith('home/')?'Connect for meals and shopping.':'Connect your trainer and trainee accounts.';
+ const button=document.getElementById('openApp');
+ button.href='intent://join/'+token+'#Intent;scheme=tandem;package=de.re99.tandem;end';
+ button.hidden=false;
+}
+</script></html>
