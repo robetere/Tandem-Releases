@@ -1,1 +1,1 @@
-{"code": 243, "name": "0.3.32", "sha256": "1f7a9457a05a211dcadd453c22f1d3459893e6db2d2f49434714f3a4c6e19db4", "notes": ["Hear ringback while calling and choose your incoming call sound from Notifications. Existing silent and custom ringtones are retained."]}
+{"code": 244, "name": "0.3.33", "sha256": "4bea27100ee918ae84b6baa3523a4a3177454e3da31eb070aa63e1c0633da49f", "notes": ["Fatty Boom Boom is now the default incoming voice and video ringtone. Custom sounds and silent settings stay unchanged."]}
