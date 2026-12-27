@@ -1,1 +1,1 @@
-{"code": 240, "name": "0.3.29", "sha256": "4398fad57c262eba9ce68c87c01a0f736a839b4e925678b11cfbce215b548505", "notes": ["Unlock Chat once per foreground session. Calls and the padlock stay on one row, with more room for messages."]}
+{"code": 241, "name": "0.3.30", "sha256": "a989fe8399cace2746d900ef4398e73cc208b40e683ba38b69ad90af7127015b", "notes": ["All coaching sharing switches now start on, including typing, presence, plans and saved step totals. Review them in Profile → Sharing settings. Previously saved choices are kept."]}
