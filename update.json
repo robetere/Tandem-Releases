@@ -1,1 +1,1 @@
-{"code": 239, "name": "0.3.28", "sha256": "4581796420bcccb4a639599690d1fba67683fd1fd978c6d3eda8d212c1937078", "notes": ["New shared weigh-ins appear in Chat with changes since the previous and first entries and a seven-day average."]}
+{"code": 240, "name": "0.3.29", "sha256": "4398fad57c262eba9ce68c87c01a0f736a839b4e925678b11cfbce215b548505", "notes": ["Unlock Chat once per foreground session. Calls and the padlock stay on one row, with more room for messages."]}
