@@ -1,1 +1,1 @@
-{"code": 242, "name": "0.3.31", "sha256": "258bc0fc8a6c342d3d72a511f4530249cd9b749db6e0e472c604b4c6d149deee", "notes": ["Last online now wraps below the call buttons so the timestamp stays readable."]}
+{"code": 243, "name": "0.3.32", "sha256": "1f7a9457a05a211dcadd453c22f1d3459893e6db2d2f49434714f3a4c6e19db4", "notes": ["Hear ringback while calling and choose your incoming call sound from Notifications. Existing silent and custom ringtones are retained."]}
