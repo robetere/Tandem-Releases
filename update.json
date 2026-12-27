@@ -1,1 +1,1 @@
-{"code": 238, "name": "0.3.27", "sha256": "515bde88942efd40dc08d188b96098a34e25042039e8cd5720a0af6c6cce52e8", "notes": ["Fix an immediate crash when opening voice or video calls on Android."]}
+{"code": 239, "name": "0.3.28", "sha256": "4581796420bcccb4a639599690d1fba67683fd1fd978c6d3eda8d212c1937078", "notes": ["New shared weigh-ins appear in Chat with changes since the previous and first entries and a seven-day average."]}
